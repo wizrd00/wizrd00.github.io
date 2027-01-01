@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Thoughts on Arash</title>
+		<link>http://localhost:1313/categories/thoughts/</link>
+		<description>Recent content in Thoughts on Arash</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Dec 2026 04:39:26 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/thoughts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Why AI Has Had Less Impact on Embedded (In a Good Way)</title>
+				<link>http://localhost:1313/posts/thoughts/ai-impact-on-embedded/</link>
+				<pubDate>Thu, 24 Dec 2026 04:39:26 -0500</pubDate>
+				<guid>http://localhost:1313/posts/thoughts/ai-impact-on-embedded/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

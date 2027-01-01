@@ -49,10 +49,14 @@ style = "github-dark"
   weight = 1
   url  = "posts/"
 [[menu.main]]
-  name = "Projects"
+  name = "Thoughts"
   weight = 2
+  url  = "categories/thoughts"
+[[menu.main]]
+  name = "Projects"
+  weight = 3
   url = "categories/projects/"
 [[menu.main]]
   name = "About"
-  weight = 3
+  weight = 4
   url = "about/"
