@@ -30,6 +30,12 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+
+      - name: Install Dart Sass
+        run: npm install --global sass
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
