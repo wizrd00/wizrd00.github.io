@@ -32,9 +32,11 @@ jobs:
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
       - name: Install Dart Sass
-        run: npm install --global sass
+        run: npm install --global --allow-scripts=@parcel/watcher sass
 
       - name: Setup Pages
         id: pages

@@ -1,7 +1,7 @@
 baseurl = "http://wizrd00.github.io"
 title = "Arash"
 theme = "coder"
-languagecode = "en"
+locale = "en"
 defaultcontentlanguage = "en"
 
 
