@@ -27,7 +27,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.174.0'
           extended: true
 
       - name: Setup Node.js
@@ -36,7 +36,7 @@ jobs:
           node-version: '20'
 
       - name: Install Dart Sass
-        run: npm install --global --allow-scripts=@parcel/watcher sass
+        run: sudo snap install dart-sass
 
       - name: Setup Pages
         id: pages
