@@ -2,8 +2,6 @@ baseurl = "http://wizrd00.github.io"
 title = "Arash"
 theme = "coder"
 locale = "en"
-defaultcontentlanguage = "en"
-
 
 [pagination]
 pagerSize = 20
