@@ -5,8 +5,8 @@ draft = false
 +++
 # Hi
 I'm Arash Ghaffari and I live in *Tehran*.  
-I'm a **C99** expert and *System & Network Programmer*.  
-My System is **Debian**(xfce4).  
+I'm a **C99** expert and *Embedded & Network Programmer*.  
+My System currently is **Debian**(xfce4).  
 My **C** Compiler is **clang**.  
 And I think **C99** is most brilliant and minimalist language ever made and the humankind is lucky it exists.  
 I also enjoy **Python**(only to write useful scripts).  
