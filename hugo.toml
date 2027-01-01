@@ -11,7 +11,7 @@ style = "github-dark"
 
 [params]
   author = "Arash Ghaffari"
-  info = "Network & System Programmer"
+  info = "Embedded & Network Programmer"
   description = "BrainDump"
   keywords = "blog,developer,programmer,personal"
   avatarurl = "images/avatar.png"
@@ -34,12 +34,17 @@ style = "github-dark"
   name = "Github"
   icon = "fa-brands fa-github fa-2x"
   weight = 1
-  url = "https://github.com/wizrd00/"
+  url = "https://github.com/wizrd00"
 [[params.social]]
   name = "Telegram"
   icon = "fa-brands fa-telegram fa-2x"
   weight = 3
-  url = "https://t.me/wizrd00/"
+  url = "https://t.me/wizrd00"
+[[params.social]]
+  name = "Instagram"
+  icon = "fa-brands fa-instagram fa-2x"
+  weight = 3
+  url = "https://instagram.com/wizrd00.bin"
 
 # Menu links
 [[menu.main]]
