@@ -3,7 +3,7 @@
 
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <title>
-  Why AI Has Had Less Impact on Embedded (In a Good Way) · Arash
+  Why I Think AI Has Had Less Impact on Embedded (In a Good Way) · Arash
 </title>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,8 +20,8 @@
     Link to heading
   
 
-In this post, I share some of my thoughts on why embedded programmer should be
-less woried than developers in other fields about being replaced by AI agents.
+In this post, I share some of my thoughts on why embedded programmers should be
+less worried than developers in other fields about being replaced by AI agents.
 
   What Do I Mean by AI&rsquo;s Impact?
   
@@ -36,14 +36,14 @@ would do this procedure:">
 
 
 	<meta name="twitter:card" content="summary">
-	<meta name="twitter:title" content="Why AI Has Had Less Impact on Embedded (In a Good Way)">
-	<meta name="twitter:description" content="Introduction: Should Embedded Programmers Worry? Link to heading In this post, I share some of my thoughts on why embedded programmer should be less woried than developers in other fields about being replaced by AI agents.
+	<meta name="twitter:title" content="Why I Think AI Has Had Less Impact on Embedded (In a Good Way)">
+	<meta name="twitter:description" content="Introduction: Should Embedded Programmers Worry? Link to heading In this post, I share some of my thoughts on why embedded programmers should be less worried than developers in other fields about being replaced by AI agents.
 What Do I Mean by AI’s Impact? Link to heading In the past few years before LLMs, whenever we wanted to write a program, we would do this procedure:">
 
 <meta property="og:url" content="http://localhost:1313/posts/thoughts/ai-impact-on-embedded/">
 	<meta property="og:site_name" content="Arash">
-	<meta property="og:title" content="Why AI Has Had Less Impact on Embedded (In a Good Way)">
-	<meta property="og:description" content="Introduction: Should Embedded Programmers Worry? Link to heading In this post, I share some of my thoughts on why embedded programmer should be less woried than developers in other fields about being replaced by AI agents.
+	<meta property="og:title" content="Why I Think AI Has Had Less Impact on Embedded (In a Good Way)">
+	<meta property="og:description" content="Introduction: Should Embedded Programmers Worry? Link to heading In this post, I share some of my thoughts on why embedded programmers should be less worried than developers in other fields about being replaced by AI agents.
 What Do I Mean by AI’s Impact? Link to heading In the past few years before LLMs, whenever we wanted to write a program, we would do this procedure:">
 	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
@@ -144,6 +144,10 @@ What Do I Mean by AI’s Impact? Link to heading In the past few years before LL
             </li>
           
             <li class="navigation-item">
+              <a class="navigation-link " href="/categories/thoughts">Thoughts</a>
+            </li>
+          
+            <li class="navigation-item">
               <a class="navigation-link " href="/categories/projects/">Projects</a>
             </li>
           
@@ -167,7 +171,7 @@ What Do I Mean by AI’s Impact? Link to heading In the past few years before LL
         <div class="post-title">
           <h1 class="title">
             <a class="title-link" href="http://localhost:1313/posts/thoughts/ai-impact-on-embedded/">
-              Why AI Has Had Less Impact on Embedded (In a Good Way)
+              Why I Think AI Has Had Less Impact on Embedded (In a Good Way)
             </a>
           </h1>
         </div>
@@ -181,7 +185,7 @@ What Do I Mean by AI’s Impact? Link to heading In the past few years before LL
             </span>
             <span class="reading-time">
               <i class="fa-solid fa-clock" aria-hidden="true"></i>
-              One-minute read
+              6-minute read
             </span>
           </div>
           <div class="authors">
@@ -225,15 +229,15 @@ What Do I Mean by AI’s Impact? Link to heading In the past few years before LL
     <span class="sr-only">Link to heading</span>
   </a>
 </h3>
-<p>In this post, I share some of my thoughts on why embedded programmer should be
-less woried than developers in other fields about being replaced by AI agents.</p>
-<h5 id="what-do-i-mean-by-ais-impact">
+<p>In this post, I share some of my thoughts on why embedded programmers should be
+less worried than developers in other fields about being replaced by AI agents.</p>
+<h4 id="what-do-i-mean-by-ais-impact">
   What Do I Mean by AI&rsquo;s Impact?
   <a class="heading-link" href="#what-do-i-mean-by-ais-impact">
     <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
     <span class="sr-only">Link to heading</span>
   </a>
-</h5>
+</h4>
 <p>In the past few years before LLMs, whenever we wanted to write a program, we
 would do this procedure:</p>
 <ol>
@@ -241,21 +245,223 @@ would do this procedure:</p>
 paper</li>
 <li>Figuring out what each part of the program needs (like frameworks, libraries
 etc)</li>
-<li>Implementing each part and test it independently (with huge amount of time on
-debugging)</li>
-<li>start glowing each part together</li>
-<li>debugging for hours and days</li>
+<li>Implementing each part and testing it independently (with huge amount of time
+on debugging)</li>
+<li>Gluing the parts</li>
+<li>Debugging for hours and days</li>
 </ol>
-<p>after these steps we could finally run the program with success.</p>
+<p>After these steps we could finally run the program with success.</p>
 <p>But the procedure is very different now:</p>
 <ol>
-<li>Programmers ask AI how to write a the program (the AI does the schematic and
+<li>Programmers ask AI how to write the program (the AI does the schematic and
 architecture)</li>
-<li>They tell AI which parts to keep and which part to remove</li>
-<li>They tell AI to implement it</li>
+<li>They tell AI which parts to keep and which parts to remove</li>
 <li>They ask AI to debug the program if it doesn&rsquo;t run successfully</li>
 </ol>
-<p>I call it AI Impact.</p>
+<blockquote>
+<p>I call it <strong>AI Impact</strong>.</p>
+</blockquote>
+<h4 id="what-does-ai-need-to-be-effective">
+  What does AI need to be Effective?
+  <a class="heading-link" href="#what-does-ai-need-to-be-effective">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h4>
+<p>An AI model&rsquo;s performance in a specific field very depends on the quality of its
+training data.
+The less specialized data, more its performance will decrease.<br>
+So <strong>lack of relevant training data ~ lower accuracy in that field.</strong></p>
+<h4 id="what-is-special-about-embedded-software">
+  What is Special About Embedded Software?
+  <a class="heading-link" href="#what-is-special-about-embedded-software">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h4>
+<p>Embedded programs have several features (I might have forgotten some of them to
+mention) that make them different from software in other fields.</p>
+<h6 id="closeness-to-hardware">
+  Closeness to Hardware
+  <a class="heading-link" href="#closeness-to-hardware">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>These programs work with hardware in a very close way and sometimes these
+hardwares are built for a specific task.
+So these programs are very dependent on their hardware (sometimes there is only
+one device of its kind in the world and the code is written just
+for that device)</p>
+<h6 id="predictability">
+  Predictability
+  <a class="heading-link" href="#predictability">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Embedded programs must be very predictable.
+They can&rsquo;t just fail because of an error or exception because they may
+be installed on thousands of devices and they must be working as long as its
+hardware works</p>
+<p>When something is going wrong it&rsquo;s not possible to show an error and exit.
+The program must handle the problem and keep working so unpredictable behaviour
+won&rsquo;t satisfy this requirement</p>
+<p>For example, suppose you&rsquo;ve allocated <strong>75</strong>KiB of memory for a display (240x320
+pixels, one byte per pixel) and your device has only <strong>100</strong>KiB of RAM; The
+size of this buffer cannot be anything but exactly <strong>75</strong>KiB and also the
+program must never write after <strong>75</strong>KiB limit.</p>
+<h6 id="real-time-behaviour">
+  Real-Time Behaviour
+  <a class="heading-link" href="#real-time-behaviour">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Many embedded programs need to be real-time and their timing has to be tested on
+the real device, and some parameters must be modified again, like the maps in a
+ECU; so timing must be very precise (if car airbag opens a few milliseconds late
+people can get hurt)</p>
+<h6 id="confidentiality">
+  Confidentiality
+  <a class="heading-link" href="#confidentiality">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Embedded code often are private.
+A small security bug in a POS or a router can put thousands of users at risk,
+and they have no idea what a hacker can do with it.
+In some cases the code also must be hard to dump (like code of a Tesla car or a
+ballistic missile)</p>
+<h4 id="can-ai-meet-these-requirements">
+  Can AI Meet These Requirements?
+  <a class="heading-link" href="#can-ai-meet-these-requirements">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h4>
+<p>I won&rsquo;t be harsh and say &ldquo;No It Can&rsquo;t&rdquo; but I&rsquo;m gonna say why in each of
+these fields it can cause serious issues.</p>
+<h6 id="why-ai-struggles-with-hardware">
+  Why AI Struggles with Hardware
+  <a class="heading-link" href="#why-ai-struggles-with-hardware">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>AI can write close-to-hardware code, but it can cause several problems:</p>
+<ul>
+<li>it may not know about the errata or hardware bugs of some boards</li>
+<li>it may clear an interrupt flag with <code>|=</code> on a &ldquo;write 1 to clear&rdquo; register,
+which also clears other interrupt flags.</li>
+<li>it may connect a button to a boot pin, such as GPIO0 or GPIO15 on
+the ESP8266 so the board might fail to boot (and you think the power supply is
+the problem like I did)</li>
+<li>it may use a 7-bit I2C address where the library expects it to be shifted left
+by one bit (for R/W bit)</li>
+</ul>
+<h6 id="why-can-ai-generate-unpredictable-codes">
+  Why Can AI Generate Unpredictable Codes?
+  <a class="heading-link" href="#why-can-ai-generate-unpredictable-codes">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Many code examples over the internet and specialy GitHub only handle cases where
+everything goes right So AI learns them and repeats their mistakes:</p>
+<ul>
+<li>it may use <code>malloc</code> and <code>free</code> in a program, which can cause heap
+fragmentation</li>
+<li>it may write <code>while (!flag);</code> without a timeout, so program hangs if the
+hardware doesn&rsquo;t respond and the whole device will freeze</li>
+<li>it may assume that an I2C read always succeeds and use invalid data</li>
+<li>it may overflows the buffer, for example it uses <code>strcpy</code> or <code>sprintf</code> without
+checking the buffer size</li>
+<li>it may overflows the stack by create large local arrays or deep recursions on
+a device with a tiny RAM</li>
+<li>it may shares data between an interrupt and the main loop
+without lock</li>
+</ul>
+<p>These bugs may not appear in a short test, but they can appear after weeks in
+real situations</p>
+<h6 id="real-time-problems">
+  Real-Time Problems
+  <a class="heading-link" href="#real-time-problems">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Timing depends on the hardware, compiler settings and real tests so AI can&rsquo;t
+measure these and makes this mistakes :</p>
+<ul>
+<li>it may confuses <em>fast</em> with <em>real-time</em> and may improve the average speed,
+when the worst-case response time really matters</li>
+<li>it may say that a function takes a few microseconds without measuring anything</li>
+<li>it may put an <code>ESP_LOGI</code> call inside an ISR 😂</li>
+<li>it may choose priorities that look reasonable but cause starvation</li>
+</ul>
+<h6 id="security-and-privacy-problems">
+  Security and Privacy Problems
+  <a class="heading-link" href="#security-and-privacy-problems">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Code that works isn&rsquo;t always secure.</p>
+<ul>
+<li>it may put a Wi-Fi password or API key directly in the firmware code where
+someone can read it by dumping the memory</li>
+<li>it may not remind you to lock JTAG or SWD and enable readout protection in the
+final products</li>
+<li>It may write OTA update code that works but doesn&rsquo;t check the firmware
+signature</li>
+<li>If you send your code or keys to a AI in the cloud, <strong>&ldquo;They&rdquo;</strong> can see it to
+(it&rsquo;s not AI mistake though)</li>
+</ul>
+<h6 id="other-mistakes-that-ai-makes">
+  Other Mistakes That AI Makes
+  <a class="heading-link" href="#other-mistakes-that-ai-makes">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h6>
+<p>Experienced embedded programmers also make mistakes, but they usually <strong>know
+when they aren&rsquo;t sure</strong>, and they check the datasheet but AI models work in
+different way</p>
+<ul>
+<li><strong>Inventing things</strong>: AI may use a function, macro that sounds right but
+doesn&rsquo;t really exist in the SDK (<em><strong>Overgeneralization</strong></em>)</li>
+<li><strong>Mixing versions</strong>: For example, it may use both old and new I2C API of a SDK
+in the same code</li>
+<li><strong>Guessing missing details</strong>: If it hasn&rsquo;t seen schematic, it may assume a pin
+number or frequency without asking</li>
+<li><strong>False confidence</strong>: It can give you a wrong answer in the same way as a
+correct one</li>
+<li><strong>Agreeing with the user</strong>: If you confidently give it a wrong explanation for
+a bug, it will probably accept it and change the code
+(<a href="https://en.wikipedia.org/wiki/Sycophancy_%28artificial_intelligence%29"  class="external-link" target="_blank" rel="noopener"><em>Sycophancy</em></a>)</li>
+</ul>
+<h5 id="the-main-reason-limited-learning-resources-for-ai">
+  The Main Reason: Limited Learning Resources for AI
+  <a class="heading-link" href="#the-main-reason-limited-learning-resources-for-ai">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h5>
+<p>As I said in <a href="#what-does-ai-need-to-be-effective" >earlier</a>, AI models learn
+from training data, but a lot of real embedded code is private. Companies don&rsquo;t
+publish the firmware of their cars, medical devices or industrial
+machines</p>
+<p>There are many examples for popular boards like Arduino, ESP32 and ESP8266, but
+much less for rare or custom hardware
+Also many public examples are written for learning or quick prototypes, not for
+real products</p>
+<p>As a result, AI may write code that looks like a good demo but isn&rsquo;t reliable
+enough for a real device.</p>
+<p><strong>So, should embedded programmers worry?</strong><br>
+In my opinion, less than others, as long
+as real hardware and real responsibility are part of the job.</p>
 
       </div>
 
@@ -283,7 +489,9 @@ architecture)</li>
   <section class="container">
     ©
     
-    2026
+      2026 -
+    
+    2027
      Arash Ghaffari 
     ·
     

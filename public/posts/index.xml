@@ -14,11 +14,11 @@
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Why AI Has Had Less Impact on Embedded (In a Good Way)</title>
+				<title>Why I Think AI Has Had Less Impact on Embedded (In a Good Way)</title>
 				<link>http://localhost:1313/posts/thoughts/ai-impact-on-embedded/</link>
 				<pubDate>Thu, 24 Dec 2026 04:39:26 -0500</pubDate>
 				<guid>http://localhost:1313/posts/thoughts/ai-impact-on-embedded/</guid>
-				<description></description>
+				<description>&lt;h3 id=&#34;introduction-should-embedded-programmers-worry&#34;&gt;&#xA;  Introduction: Should Embedded Programmers Worry?&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#introduction-should-embedded-programmers-worry&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;In this post, I share some of my thoughts on why embedded programmers should be&#xA;less worried than developers in other fields about being replaced by AI agents.&lt;/p&gt;&#xA;&lt;h4 id=&#34;what-do-i-mean-by-ais-impact&#34;&gt;&#xA;  What Do I Mean by AI&amp;rsquo;s Impact?&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#what-do-i-mean-by-ais-impact&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h4&gt;&#xA;&lt;p&gt;In the past few years before LLMs, whenever we wanted to write a program, we&#xA;would do this procedure:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>CheatSheet</title>
